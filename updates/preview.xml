@@ -4,29 +4,25 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.25</title>
-      <description># Jarvey 1.0.25
+      <title>Jarvey 1.0.26</title>
+      <description># Jarvey 1.0.26
 
-- Corrige el texto que aparecia menos nitido al abrir un menu o lista y se ajustaba despues.
-- Prepara la tipografia M1 de los controles nuevos antes de su primer dibujo, incluyendo filas virtualizadas y ventanas dinamicas.
-- Conserva la misma tipografia, tamano, grosor, suavizado y atlas M1/K3D aprobados, sin aumentar la frecuencia del recorrido de respaldo.
-- Mantiene las mejoras de identidad de parametros entre modelos y el cierre corregido del actualizador.
+- Actualiza la apariencia de escritorio y varios controles de la interfaz.
+- Incluye mejoras en la revision de incidencias, busqueda y seleccion.
+- Reduce trabajo innecesario al procesar marcadores de fotos 360.
+- Ofrece conservar los datos locales o solicitar su eliminacion al desinstalar.
 
-Esta correccion de texto solo requiere actualizar Jarvey. No requiere volver a
-exportar modelos ni modificar sus datos. El instalador conserva el publicador
-de Revit de la version anterior y tus proyectos locales.
+Al actualizar, instala sobre la version existente; no es necesario desinstalar
+Jarvey. Cierra Jarvey y Revit antes de instalar. La desinstalacion conserva los
+datos por defecto; la eliminacion opcional puede borrar trabajo no sincronizado.
+No se incluyen proyectos, fotos ni credenciales en el instalador.
 
-Al actualizar desde 1.0.22 o anterior, si el instalador detecta Jarvey abierto,
-cancela el instalador, termina de sincronizar y cierra Jarvey normalmente.
-Despues ejecuta directamente el instalador descargado. No desinstales ni borres
-proyectos. Cierra Revit antes de instalar.
-
-No incluye modelos, fotografias ni credenciales. La firma Ed25519 protege la
-actualizacion; el instalador todavia no dispone de certificado Authenticode y
-Windows puede mostrar el editor como desconocido.
+La optimizacion adicional de fluidez de modelos 3D grandes sigue en desarrollo.
+La firma Ed25519 verifica la actualizacion. El instalador no tiene aun certificado
+Windows Authenticode y Windows puede mostrar el editor como desconocido.
 </description>
-      <pubDate>Fri, 20 Nov 2026 18:37:21 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.25/Jarvey-Setup-1.0.25-win-x64.exe?download=1" length="83806844" type="application/octet-stream" sparkle:version="1.0.0.29" sparkle:shortVersionString="1.0.25" sparkle:os="windows-x64" sparkle:edSignature="kRFCg8cEuiRcIHdPuuAp/Po//0qUa3f4e01LT6vyyLSfi6CcfcKP11fZKt7jYvJXKEU16agUXg6I7wtHVMwFBw==" />
+      <pubDate>Thu, 03 Dec 2026 16:26:11 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.26/Jarvey-Setup-1.0.26-win-x64.exe?download=1" length="94160527" type="application/octet-stream" sparkle:version="1.0.0.30" sparkle:shortVersionString="1.0.26" sparkle:os="windows-x64" sparkle:edSignature="4PITIW0c1ooe8nI4krfs2fznnejgrfcmRpkR8vxhuI58WU3piCd10OxDjHHDZi81swuTdVfwnvwfQYg8c1JQDw==" />
     </item>
   </channel>
 </rss>
