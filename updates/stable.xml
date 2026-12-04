@@ -4,29 +4,17 @@
     <title>Jarvey - stable</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.25</title>
-      <description># Jarvey 1.0.25
+      <title>Jarvey 1.0.27</title>
+      <description># Jarvey 1.0.27
 
-- Corrige el texto que aparecia menos nitido al abrir un menu o lista y se ajustaba despues.
-- Prepara la tipografia M1 de los controles nuevos antes de su primer dibujo, incluyendo filas virtualizadas y ventanas dinamicas.
-- Conserva la misma tipografia, tamano, grosor, suavizado y atlas M1/K3D aprobados, sin aumentar la frecuencia del recorrido de respaldo.
-- Mantiene las mejoras de identidad de parametros entre modelos y el cierre corregido del actualizador.
+- Al mover la caja de sección, Jarvey reutiliza el mismo cálculo para recortar la vista y comprobar la posición de los elementos.
+- Al usar fotos 360, el visor evita cálculos repetidos al pasar el puntero por los marcadores. En los modelos con dibujo compacto también evita preparar las capas que la cámara no muestra.
+- Los modelos con dibujo compacto se encuadran al abrir el proyecto y conservan la geometría de cada elemento al seleccionarlo o cortarlo.
 
-Esta correccion de texto solo requiere actualizar Jarvey. No requiere volver a
-exportar modelos ni modificar sus datos. El instalador conserva el publicador
-de Revit de la version anterior y tus proyectos locales.
-
-Al actualizar desde 1.0.22 o anterior, si el instalador detecta Jarvey abierto,
-cancela el instalador, termina de sincronizar y cierra Jarvey normalmente.
-Despues ejecuta directamente el instalador descargado. No desinstales ni borres
-proyectos. Cierra Revit antes de instalar.
-
-No incluye modelos, fotografias ni credenciales. La firma Ed25519 protege la
-actualizacion; el instalador todavia no dispone de certificado Authenticode y
-Windows puede mostrar el editor como desconocido.
+Se conservan la resolución de la vista y los materiales del proyecto. Para instalar la actualización, cierra Jarvey y Revit y ejecuta el instalador sobre la versión existente.
 </description>
-      <pubDate>Fri, 20 Nov 2026 18:37:23 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.25/Jarvey-Setup-1.0.25-win-x64.exe?download=1" length="83806844" type="application/octet-stream" sparkle:version="1.0.0.29" sparkle:shortVersionString="1.0.25" sparkle:os="windows-x64" sparkle:edSignature="kRFCg8cEuiRcIHdPuuAp/Po//0qUa3f4e01LT6vyyLSfi6CcfcKP11fZKt7jYvJXKEU16agUXg6I7wtHVMwFBw==" />
+      <pubDate>Fri, 04 Dec 2026 20:16:40 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.27/Jarvey-Setup-1.0.27-win-x64.exe?download=1" length="94158858" type="application/octet-stream" sparkle:version="1.0.0.31" sparkle:shortVersionString="1.0.27" sparkle:os="windows-x64" sparkle:edSignature="ZgnCUrjVCkR00TeB6vuQFuU+iJXxJ1Gf1hcEIFxoYuV1mwvGIRtwF1Lq9K43EsjT6Ct/PDxY00uI5+8iy2eMBQ==" />
     </item>
   </channel>
 </rss>
