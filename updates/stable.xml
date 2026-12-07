@@ -4,17 +4,19 @@
     <title>Jarvey - stable</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.27</title>
-      <description># Jarvey 1.0.27
+      <title>Jarvey 1.0.28</title>
+      <description># Jarvey 1.0.28 para Windows
 
-- Al mover la caja de sección, Jarvey reutiliza el mismo cálculo para recortar la vista y comprobar la posición de los elementos.
-- Al usar fotos 360, el visor evita cálculos repetidos al pasar el puntero por los marcadores. En los modelos con dibujo compacto también evita preparar las capas que la cámara no muestra.
-- Los modelos con dibujo compacto se encuadran al abrir el proyecto y conservan la geometría de cada elemento al seleccionarlo o cortarlo.
+- El visor 3D agrupa el dibujo de piezas opacas para que girar y desplazar modelos grandes sea más fluido, también con una caja de sección activa. Las piezas conservan su geometría para selección y detección de interferencias.
+- El corte distingue las caras en contacto y marca en rojo los bordes seccionados. Puedes arrastrar el centro de la cruz del plano para colocarlo en otra superficie.
+- Desde la barra 3D o desde Sección, «Crear incidencia» conserva el primer clic mientras se comprueban los permisos. Si falta la sesión, Jarvey indica cómo abrir el proyecto desde la nube.
+- El publicador de Revit y el visor permiten trabajar con los ejes, niveles y vínculos visibles de una vista. La búsqueda por modelo reconoce el archivo de origen de los elementos vinculados.
+- El cubo 3D permite orientar la vista sin mostrar el texto de ayuda al pasar el puntero.
 
-Se conservan la resolución de la vista y los materiales del proyecto. Para instalar la actualización, cierra Jarvey y Revit y ejecuta el instalador sobre la versión existente.
+Para instalar la actualización, cierra Jarvey y Revit cuando lo solicite el instalador.
 </description>
-      <pubDate>Fri, 04 Dec 2026 20:16:40 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.27/Jarvey-Setup-1.0.27-win-x64.exe?download=1" length="94158858" type="application/octet-stream" sparkle:version="1.0.0.31" sparkle:shortVersionString="1.0.27" sparkle:os="windows-x64" sparkle:edSignature="ZgnCUrjVCkR00TeB6vuQFuU+iJXxJ1Gf1hcEIFxoYuV1mwvGIRtwF1Lq9K43EsjT6Ct/PDxY00uI5+8iy2eMBQ==" />
+      <pubDate>Mon, 07 Dec 2026 04:23:26 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.28/Jarvey-Setup-1.0.28-win-x64.exe?download=1" length="94966705" type="application/octet-stream" sparkle:version="1.0.0.32" sparkle:shortVersionString="1.0.28" sparkle:os="windows-x64" sparkle:edSignature="OVEjZ7ENGydlg3LvV5SAnkqhiomVcyDRe0YLdauc3GCmhzyVTSgjY12xLvaqY6aUti3oYjvg9tu1UYn1o2egDg==" />
     </item>
   </channel>
 </rss>

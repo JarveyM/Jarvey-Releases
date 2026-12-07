@@ -5,7 +5,7 @@ no contiene el codigo fuente, cuentas, claves ni proyectos BIM de los usuarios.
 
 ## Descargar
 
-[Ultima version estable: Jarvey 1.0.25](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.25)
+[Descargar Jarvey 1.0.28 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.28)
 
 [Instaladores y versiones publicadas](https://github.com/JarveyM/Jarvey-Releases/releases)
 
@@ -13,14 +13,13 @@ no contiene el codigo fuente, cuentas, claves ni proyectos BIM de los usuarios.
 - Complemento opcional: Revit 2026.5 o posterior dentro de Revit 2026.
 - Para actualizar una version anterior a 1.0.0-rc.2, instala manualmente una vez.
 - Desde rc.2: Ayuda > Buscar actualizaciones, o aviso automatico en Jarvey.
-- Jarvey 1.0.25 se ofrece tanto en el canal estable como en el de pruebas.
+- Jarvey 1.0.28 está disponible en el canal estable.
 - Cierra Revit y termina de sincronizar antes de instalar. No se fuerza el cierre.
 - Proyectos locales, Inbox y preferencias se conservan.
 
-La version 1.0.25 corrige el texto que se ajustaba despues de abrir menus y
-listas. Prepara M1 antes del primer dibujo, conservando la tipografia y el
-suavizado aprobados. Esta correccion solo requiere actualizar Jarvey; no requiere
-volver a exportar los modelos.
+La versión 1.0.28 mejora la fluidez al girar y desplazar modelos en 3D,
+también con una caja de sección activa. Incluye mejoras en la creación de
+incidencias y en la publicación de ejes, niveles y vínculos desde Revit.
 
 Conserva la identidad de parametros compartidos por GUID introducida en 1.0.24.
 Para incorporar GUID ausentes en modelos publicados anteriormente, utiliza el
