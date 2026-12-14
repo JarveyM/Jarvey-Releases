@@ -1,53 +1,34 @@
-# Jarvey Para Windows
+# Jarvey para Windows
 
-Distribucion oficial de instaladores y avisos de actualizacion. Este repositorio
-no contiene el codigo fuente, cuentas, claves ni proyectos BIM de los usuarios.
+Distribución oficial de instaladores y avisos de actualización de Jarvey.
 
 ## Descargar
 
-[Descargar Jarvey 1.0.28 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.28)
+[Descargar Jarvey 1.0.29 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.29/Jarvey-Setup-1.0.29-win-x64.exe?download=1)
 
-[Instaladores y versiones publicadas](https://github.com/JarveyM/Jarvey-Releases/releases)
+[Notas de la versión 1.0.29](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.29) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
 
-- Windows 10 21H1 / Windows 11, x64.
-- Complemento opcional: Revit 2026.5 o posterior dentro de Revit 2026.
-- Para actualizar una version anterior a 1.0.0-rc.2, instala manualmente una vez.
-- Desde rc.2: Ayuda > Buscar actualizaciones, o aviso automatico en Jarvey.
-- Jarvey 1.0.28 está disponible en el canal estable.
-- Cierra Revit y termina de sincronizar antes de instalar. No se fuerza el cierre.
-- Proyectos locales, Inbox y preferencias se conservan.
+Jarvey 1.0.29 está disponible en los canales estable y de prueba. Mejora la navegación 3D con sombras y cortes, el aislamiento de elementos y el cierre en Windows. Permite crear proyectos vacíos, importar y exportar IFC y combinar modelos con publicaciones de Revit. También incluye mejoras en sellos, incidencias y exportación BCF.
 
-La versión 1.0.28 mejora la fluidez al girar y desplazar modelos en 3D,
-también con una caja de sección activa. Incluye mejoras en la creación de
-incidencias y en la publicación de ejes, niveles y vínculos desde Revit.
+## Actualizar
 
-Conserva la identidad de parametros compartidos por GUID introducida en 1.0.24.
-Para incorporar GUID ausentes en modelos publicados anteriormente, utiliza el
-publicador actualizado y publica esos modelos una vez. No borres ni recrees
-proyectos. Las condiciones numericas antiguas no se convierten automaticamente:
-vuelve a elegir su propiedad para usar la identidad unificada.
+- Se requiere Windows 10 21H1 o Windows 11 de 64 bits. El complemento opcional funciona con Revit 2026.5 o posterior dentro de la serie 2026.
+- A partir de 1.0.0-rc.2, abre **Ayuda → Buscar actualizaciones** o espera el aviso automático de Jarvey. En versiones anteriores, instala manualmente una vez.
+- Termina de sincronizar, guarda tu trabajo y cierra Revit antes de instalar. El instalador conserva tus proyectos locales, la bandeja de entrada y las preferencias.
+- Si el instalador indica que Jarvey sigue abierto, cancela la instalación, termina la sincronización y cierra Jarvey normalmente. Espera unos segundos y vuelve a ejecutar el instalador descargado. No hace falta desinstalar ni borrar los proyectos.
 
-Conserva el cierre corregido al actualizar desde Jarvey. Si el
-instalador indica que Jarvey sigue abierto, cancela el instalador, sincroniza y
-cierra Jarvey normalmente. Luego ejecuta el instalador descargado, sin
-desinstalar ni borrar proyectos. Esto puede ser necesario la primera vez al
-actualizar desde una version anterior a 1.0.23.
+Se conserva la identificación por GUID de los parámetros compartidos introducida en 1.0.24. Si faltan esos identificadores en publicaciones antiguas, vuelve a publicar los modelos con el complemento actualizado. Para usar la identidad unificada en condiciones numéricas antiguas, vuelve a elegir la propiedad.
 
 ## Canales
 
-`updates/stable.xml`: versiones aprobadas para uso general. No incluye candidatas.
-`updates/preview.xml`: candidatas para pruebas. Se activa desde Ayuda en Jarvey;
-el cambio se aplica al reiniciar. Instalar una candidata no la convierte en estable.
+El canal estable usa `updates/stable.xml` para versiones de uso general. El canal de prueba usa `updates/preview.xml` y también puede ofrecer versiones candidatas. Puedes cambiar de canal desde **Ayuda**. El cambio se aplica al reiniciar Jarvey.
 
-## Verificacion
+## Verificación
 
-Los instaladores de actualizacion se verifican con Ed25519 en Jarvey antes de
-ejecutarse. Clave publica:
+Jarvey verifica la firma Ed25519 de las actualizaciones antes de ejecutarlas con esta clave pública.
 
 ```text
 keA1/LvkCxnAlfdGawTwVuUJG079Y2/c7XnWKBdYuuU=
 ```
 
-Cada version incluye su SHA-256 y firma Ed25519. Esta firma no es un certificado
-Windows Authenticode: Windows puede mostrar editor desconocido y pedir permisos
-de administrador. No compartas contrasenas ni claves para instalar Jarvey.
+Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.29 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.

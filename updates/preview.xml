@@ -4,25 +4,23 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.26</title>
-      <description># Jarvey 1.0.26
+      <title>Jarvey 1.0.29</title>
+      <description># Jarvey 1.0.29 para Windows
 
-- Actualiza la apariencia de escritorio y varios controles de la interfaz.
-- Incluye mejoras en la revision de incidencias, busqueda y seleccion.
-- Reduce trabajo innecesario al procesar marcadores de fotos 360.
-- Ofrece conservar los datos locales o solicitar su eliminacion al desinstalar.
+- Los proyectos locales grandes se abren más rápido y conservan la verificación de integridad de sus archivos.
+- Mejoramos la respuesta al girar, seleccionar, cortar y aislar piezas en modelos federados. Las sombras se actualizan al ocultar elementos o mover el corte.
+- Con varias publicaciones abiertas, el visor mantiene agrupadas las piezas compatibles al activar las sombras y al retirar el plano o la caja de sección.
+- Al aislar se ocultan los pines de fotos 360. Al recuperar la visibilidad vuelven los pines que corresponden a la vista.
+- El ojo permite volver a mostrar las piezas ocultas. El botón de plantilla permite retirar y volver a aplicar sus colores, transparencias y ocultaciones sin perder las reglas guardadas.
+- Actualizamos los perfiles gráficos con Luz de día, sombras en tiempo real y respuesta rápida en equipos compatibles. Se conservan las preferencias personalizadas.
+- Corregimos un fallo de cierre en Windows que podía ocurrir con herramientas de accesibilidad conectadas.
+- Puedes crear proyectos vacíos, importar archivos IFC y añadir publicaciones de Revit al mismo proyecto. La exportación IFC permite elegir modelos o grupos de búsqueda y usar conjuntos de propiedades definidos en un archivo de texto.
+- Las incidencias incorporan los valores del sello, incluido el vencimiento. La exportación BCF conserva las preferencias de cada usuario.
 
-Al actualizar, instala sobre la version existente; no es necesario desinstalar
-Jarvey. Cierra Jarvey y Revit antes de instalar. La desinstalacion conserva los
-datos por defecto; la eliminacion opcional puede borrar trabajo no sincronizado.
-No se incluyen proyectos, fotos ni credenciales en el instalador.
-
-La optimizacion adicional de fluidez de modelos 3D grandes sigue en desarrollo.
-La firma Ed25519 verifica la actualizacion. El instalador no tiene aun certificado
-Windows Authenticode y Windows puede mostrar el editor como desconocido.
+Para instalar la actualización, cierra Jarvey y Revit cuando lo solicite el instalador.
 </description>
-      <pubDate>Thu, 03 Dec 2026 16:26:11 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.26/Jarvey-Setup-1.0.26-win-x64.exe?download=1" length="94160527" type="application/octet-stream" sparkle:version="1.0.0.30" sparkle:shortVersionString="1.0.26" sparkle:os="windows-x64" sparkle:edSignature="4PITIW0c1ooe8nI4krfs2fznnejgrfcmRpkR8vxhuI58WU3piCd10OxDjHHDZi81swuTdVfwnvwfQYg8c1JQDw==" />
+      <pubDate>Mon, 14 Dec 2026 18:25:41 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.29/Jarvey-Setup-1.0.29-win-x64.exe?download=1" length="137842866" type="application/octet-stream" sparkle:version="1.0.0.33" sparkle:shortVersionString="1.0.29" sparkle:os="windows-x64" sparkle:edSignature="CdDjCGKvd/HmATrE4w0NMd+GxoPa/NUc637hWxri8I1vXcSvL9y7zvO94K5KUxTRnXgMmlV7nujveL+eWTWkCA==" />
     </item>
   </channel>
 </rss>

@@ -4,19 +4,23 @@
     <title>Jarvey - stable</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.28</title>
-      <description># Jarvey 1.0.28 para Windows
+      <title>Jarvey 1.0.29</title>
+      <description># Jarvey 1.0.29 para Windows
 
-- El visor 3D agrupa el dibujo de piezas opacas para que girar y desplazar modelos grandes sea más fluido, también con una caja de sección activa. Las piezas conservan su geometría para selección y detección de interferencias.
-- El corte distingue las caras en contacto y marca en rojo los bordes seccionados. Puedes arrastrar el centro de la cruz del plano para colocarlo en otra superficie.
-- Desde la barra 3D o desde Sección, «Crear incidencia» conserva el primer clic mientras se comprueban los permisos. Si falta la sesión, Jarvey indica cómo abrir el proyecto desde la nube.
-- El publicador de Revit y el visor permiten trabajar con los ejes, niveles y vínculos visibles de una vista. La búsqueda por modelo reconoce el archivo de origen de los elementos vinculados.
-- El cubo 3D permite orientar la vista sin mostrar el texto de ayuda al pasar el puntero.
+- Los proyectos locales grandes se abren más rápido y conservan la verificación de integridad de sus archivos.
+- Mejoramos la respuesta al girar, seleccionar, cortar y aislar piezas en modelos federados. Las sombras se actualizan al ocultar elementos o mover el corte.
+- Con varias publicaciones abiertas, el visor mantiene agrupadas las piezas compatibles al activar las sombras y al retirar el plano o la caja de sección.
+- Al aislar se ocultan los pines de fotos 360. Al recuperar la visibilidad vuelven los pines que corresponden a la vista.
+- El ojo permite volver a mostrar las piezas ocultas. El botón de plantilla permite retirar y volver a aplicar sus colores, transparencias y ocultaciones sin perder las reglas guardadas.
+- Actualizamos los perfiles gráficos con Luz de día, sombras en tiempo real y respuesta rápida en equipos compatibles. Se conservan las preferencias personalizadas.
+- Corregimos un fallo de cierre en Windows que podía ocurrir con herramientas de accesibilidad conectadas.
+- Puedes crear proyectos vacíos, importar archivos IFC y añadir publicaciones de Revit al mismo proyecto. La exportación IFC permite elegir modelos o grupos de búsqueda y usar conjuntos de propiedades definidos en un archivo de texto.
+- Las incidencias incorporan los valores del sello, incluido el vencimiento. La exportación BCF conserva las preferencias de cada usuario.
 
 Para instalar la actualización, cierra Jarvey y Revit cuando lo solicite el instalador.
 </description>
-      <pubDate>Mon, 07 Dec 2026 04:23:26 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.28/Jarvey-Setup-1.0.28-win-x64.exe?download=1" length="94966705" type="application/octet-stream" sparkle:version="1.0.0.32" sparkle:shortVersionString="1.0.28" sparkle:os="windows-x64" sparkle:edSignature="OVEjZ7ENGydlg3LvV5SAnkqhiomVcyDRe0YLdauc3GCmhzyVTSgjY12xLvaqY6aUti3oYjvg9tu1UYn1o2egDg==" />
+      <pubDate>Mon, 14 Dec 2026 18:25:44 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.29/Jarvey-Setup-1.0.29-win-x64.exe?download=1" length="137842866" type="application/octet-stream" sparkle:version="1.0.0.33" sparkle:shortVersionString="1.0.29" sparkle:os="windows-x64" sparkle:edSignature="CdDjCGKvd/HmATrE4w0NMd+GxoPa/NUc637hWxri8I1vXcSvL9y7zvO94K5KUxTRnXgMmlV7nujveL+eWTWkCA==" />
     </item>
   </channel>
 </rss>
