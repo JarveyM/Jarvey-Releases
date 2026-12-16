@@ -4,17 +4,19 @@
     <title>Jarvey - stable</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.30</title>
-      <description># Jarvey 1.0.30 para Windows
+      <title>Jarvey 1.0.31</title>
+      <description># Jarvey 1.0.31 para Windows
 
-- Mejoramos la detección de interferencias con tolerancia en modelos grandes. Se corrigieron casos en los que quedaban pares pendientes al comparar piezas con superficies coincidentes.
-- El visor responde mejor al navegar mientras se procesan varias pruebas. También mejoramos la carga de pruebas reservadas y el guardado de historiales locales grandes.
-- En la exportación IFC con un archivo de propiedades personalizado puedes activar «Recuperar valores sin identificador compartido». La opción utiliza coincidencias únicas compatibles y se mantiene desactivada de forma predeterminada. Revisa los valores recuperados antes de entregar el IFC.
-- Corregimos un aviso al registrar el último proyecto abierto para el complemento de Revit.
+- En Interferencias, marca las filas y elige «Sincronizar incidencias…». Confirma «Solo la selección» para crear una incidencia por conflicto activo, incluidos los que están «Sin revisar». Se conservan los vínculos existentes.
+- Pulsa una celda de «Estado de incidencia» para abrir la ficha vinculada. Si hay varias, elige el número de incidencia. El botón «Abrir» y el doble clic en la fila muestran los objetos en 3D con la configuración de la prueba.
+- El chat de incidencias conserva los mensajes de los usuarios. Las nuevas creaciones y ediciones dejan de generar mensajes automáticos.
+- Mejoran los tiempos de detección en modelos grandes y la respuesta del visor mientras procesa los resultados.
+- Jarvey BIM Publisher para Revit 2026.5 exporta las conexiones físicas de elementos MEP. Instala el complemento y vuelve a exportar desde Revit para incluirlas. Los modelos anteriores conservan la detección por geometría.
+- En la prueba, «Ignorar conflictos → Ignorar uniones físicas verificadas» está activado por defecto para contacto, penetración y proximidad. Se conservan los cruces fuera del encaje y las pruebas de duplicados.
 
-Para instalar la actualización, cierra Jarvey y Revit cuando lo solicite el instalador.</description>
-      <pubDate>Wed, 16 Dec 2026 04:49:27 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.30/Jarvey-Setup-1.0.30-win-x64.exe?download=1" length="137865350" type="application/octet-stream" sparkle:version="1.0.0.34" sparkle:shortVersionString="1.0.30" sparkle:os="windows-x64" sparkle:edSignature="R57iLmHOREUlkqDw+6A/nqIDe0NQRaOuKUbuLTPlasn5NPHiXPyrMRegn/TSkdCUEFyZu7EbAMt+A/Z1ZyoWCg==" />
+Cierra Revit y Jarvey antes de instalar. Esta versión requiere Windows x64.</description>
+      <pubDate>Wed, 16 Dec 2026 19:31:36 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.31/Jarvey-Setup-1.0.31-win-x64.exe?download=1" length="137865411" type="application/octet-stream" sparkle:version="1.0.0.36" sparkle:shortVersionString="1.0.31" sparkle:os="windows-x64" sparkle:edSignature="xLOkf5ZqsOaTmZshHJGa+ttaoCXHxme2JTtSwp7K4QxjJVSecQgx0l+jRlApNHhRQaO3qh/0UPkE54GuHqt/DQ==" />
     </item>
   </channel>
 </rss>
