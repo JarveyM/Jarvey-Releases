@@ -4,20 +4,19 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.32-rc.1</title>
-      <description># Jarvey 1.0.32-rc.1 para Windows · Canal de pruebas
+      <title>Jarvey 1.0.32-rc.2</title>
+      <description># Jarvey 1.0.32-rc.2 para Windows · Canal de pruebas
 
-- Jarvey comprueba que la detección corresponde a los modelos y reglas actuales antes de sincronizar incidencias. Si la prueba está desactualizada, ejecuta de nuevo la detección y revisa el resultado antes de continuar.
-- Al volver a detectar, se conservan las revisiones de los pares que siguen coincidiendo. La sincronización recupera ubicaciones pendientes en incidencias individuales abiertas cuando se puede verificar la superficie.
-- Las capturas de duplicados muestran los dos elementos a la misma escala, uno al lado del otro, con el mismo punto de referencia.
-- Ante una interrupción temporal al colocar el pin o subir la imagen, Jarvey comprueba lo que ya se guardó antes de reintentar.
-- En la tabla de interferencias puedes seleccionar un intervalo con Ctrl + Mayús + clic y marcar grupos completos. Sin agrupación se muestra directamente cada interferencia.
+- En Interferencias, marca las filas, elige «Sincronizar incidencias…» y comprueba la cantidad antes de pulsar «Sincronizar selección». Jarvey procesa los conflictos activos en lotes y conserva las vinculaciones existentes.
+- El indicador de avance distingue las vistas completas de las pendientes. Si una carga se interrumpe, vuelve a sincronizar la misma selección para completar los pines e imágenes pendientes.
+- «Liberar y compartir» también está disponible en los resultados. Jarvey verifica la publicación antes de repetir una solicitud que quedó sin respuesta.
+- Si se interrumpió la carga en otro equipo, «Reservar» permite recuperar una reserva propia cuando coincide el borrador. Antes de confirmar, comprueba que el otro equipo haya dejado de editar la prueba.
 
-Para probar la creación masiva, marca las filas en Interferencias, elige «Sincronizar incidencias…» y comprueba el alcance antes de confirmar. Las incidencias se guardan en el proyecto compartido.
+Las incidencias se guardan en el proyecto compartido. Si han cambiado los modelos o las reglas, ejecuta la detección y revisa la selección antes de sincronizar.
 
 Cierra Jarvey y Revit antes de instalar. Esta versión de prueba es para Windows x64.</description>
-      <pubDate>Thu, 17 Dec 2026 00:44:18 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32-rc.1/Jarvey-Setup-1.0.32-rc.1-win-x64.exe?download=1" length="137876483" type="application/octet-stream" sparkle:version="1.0.0.37" sparkle:shortVersionString="1.0.32-rc.1" sparkle:os="windows-x64" sparkle:edSignature="fzU5V7grvd+CXewRprCD/HATxLbxhyMOmTsJekHsxCbRoYQTHR5pZgd6x4Y/hUeCB2zUsqqDo5xywp9/3f6hCw==" />
+      <pubDate>Thu, 17 Dec 2026 15:59:18 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32-rc.2/Jarvey-Setup-1.0.32-rc.2-win-x64.exe?download=1" length="137890116" type="application/octet-stream" sparkle:version="1.0.0.38" sparkle:shortVersionString="1.0.32-rc.2" sparkle:os="windows-x64" sparkle:edSignature="yWXx47CgXNHLn0CTTpv9EMg/cRCUFOv7Ni6QKpvZueO5+7QsooQ4FCGp6oAW4e4WN4hYzimYlF94A7rCwoQVAg==" />
     </item>
   </channel>
 </rss>
