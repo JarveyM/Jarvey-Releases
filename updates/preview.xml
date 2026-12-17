@@ -4,19 +4,18 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.32-rc.2</title>
-      <description># Jarvey 1.0.32-rc.2 para Windows · Canal de pruebas
+      <title>Jarvey 1.0.32-rc.3</title>
+      <description># Jarvey 1.0.32-rc.3 para Windows · Canal de pruebas
 
-- En Interferencias, marca las filas, elige «Sincronizar incidencias…» y comprueba la cantidad antes de pulsar «Sincronizar selección». Jarvey procesa los conflictos activos en lotes y conserva las vinculaciones existentes.
-- El indicador de avance distingue las vistas completas de las pendientes. Si una carga se interrumpe, vuelve a sincronizar la misma selección para completar los pines e imágenes pendientes.
-- «Liberar y compartir» también está disponible en los resultados. Jarvey verifica la publicación antes de repetir una solicitud que quedó sin respuesta.
-- Si se interrumpió la carga en otro equipo, «Reservar» permite recuperar una reserva propia cuando coincide el borrador. Antes de confirmar, comprueba que el otro equipo haya dejado de editar la prueba.
+- La generación masiva desde Interferencias continúa si dejas el ratón quieto, trabajas en otra ventana o minimizas Jarvey. Mantén el proyecto abierto y el equipo encendido, sin suspenderlo, hasta que termine.
+- Jarvey puede preparar la siguiente incidencia mientras espera la respuesta de la nube. El avance distingue las vistas guardadas de las pendientes.
+- Se corrigieron los filtros de Estado y Rótulos, la lista de estados de las incidencias vinculadas y el icono para cancelar la detección.
 
-Las incidencias se guardan en el proyecto compartido. Si han cambiado los modelos o las reglas, ejecuta la detección y revisa la selección antes de sincronizar.
+Para probar, marca las filas en Interferencias, elige «Sincronizar incidencias…» y comprueba la cantidad antes de pulsar «Sincronizar selección». Si quedaron pines o imágenes pendientes, vuelve a sincronizar la misma selección. Jarvey conserva los vínculos existentes.
 
-Cierra Jarvey y Revit antes de instalar. Esta versión de prueba es para Windows x64.</description>
-      <pubDate>Thu, 17 Dec 2026 15:59:18 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32-rc.2/Jarvey-Setup-1.0.32-rc.2-win-x64.exe?download=1" length="137890116" type="application/octet-stream" sparkle:version="1.0.0.38" sparkle:shortVersionString="1.0.32-rc.2" sparkle:os="windows-x64" sparkle:edSignature="yWXx47CgXNHLn0CTTpv9EMg/cRCUFOv7Ni6QKpvZueO5+7QsooQ4FCGp6oAW4e4WN4hYzimYlF94A7rCwoQVAg==" />
+Cierra Revit y Jarvey antes de instalar. Esta versión de prueba es para Windows x64.</description>
+      <pubDate>Thu, 17 Dec 2026 19:43:24 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32-rc.3/Jarvey-Setup-1.0.32-rc.3-win-x64.exe?download=1" length="137887496" type="application/octet-stream" sparkle:version="1.0.0.39" sparkle:shortVersionString="1.0.32-rc.3" sparkle:os="windows-x64" sparkle:edSignature="TMnY4y4ju8x9oD32wWcrBXXUhxNE3g6w+8dX1KF4o7op2UIv1mI+g+zJx197LOv79lmEJX1T2JH/C9MAGaKsDw==" />
     </item>
   </channel>
 </rss>
