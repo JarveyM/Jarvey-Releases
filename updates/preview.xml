@@ -4,18 +4,18 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.32-rc.3</title>
-      <description># Jarvey 1.0.32-rc.3 para Windows · Canal de pruebas
+      <title>Jarvey 1.0.32</title>
+      <description># Jarvey 1.0.32 para Windows x64
 
-- La generación masiva desde Interferencias continúa si dejas el ratón quieto, trabajas en otra ventana o minimizas Jarvey. Mantén el proyecto abierto y el equipo encendido, sin suspenderlo, hasta que termine.
-- Jarvey puede preparar la siguiente incidencia mientras espera la respuesta de la nube. El avance distingue las vistas guardadas de las pendientes.
-- Se corrigieron los filtros de Estado y Rótulos, la lista de estados de las incidencias vinculadas y el icono para cancelar la detección.
+- En Interferencias, marca las filas y elige «Sincronizar incidencias…». Revisa la cantidad y pulsa «Sincronizar selección». La generación de pines e imágenes continúa aunque minimices Jarvey. Mantén el proyecto abierto y el equipo encendido, sin suspenderlo.
+- Si se interrumpe la carga, vuelve a sincronizar la misma selección. Jarvey conserva los vínculos existentes y completa las vistas pendientes. También puedes recuperar una reserva propia si el borrador coincide.
+- Las nuevas incidencias de interferencias muestran la prueba en el título y los datos de los elementos en la descripción. Haz doble clic en la incidencia para seleccionar ambos objetos cuando estén disponibles.
+- Se mejoraron los filtros, las columnas de Interferencias, los desplegables de Propiedades y las flechas de Grupo de búsqueda y Plantilla.
+- Se corrigió la eliminación de proyectos y de pruebas compartidas para usuarios autorizados. Al eliminar una prueba se conservan las incidencias vinculadas.
 
-Para probar, marca las filas en Interferencias, elige «Sincronizar incidencias…» y comprueba la cantidad antes de pulsar «Sincronizar selección». Si quedaron pines o imágenes pendientes, vuelve a sincronizar la misma selección. Jarvey conserva los vínculos existentes.
-
-Cierra Revit y Jarvey antes de instalar. Esta versión de prueba es para Windows x64.</description>
-      <pubDate>Thu, 17 Dec 2026 19:43:24 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32-rc.3/Jarvey-Setup-1.0.32-rc.3-win-x64.exe?download=1" length="137887496" type="application/octet-stream" sparkle:version="1.0.0.39" sparkle:shortVersionString="1.0.32-rc.3" sparkle:os="windows-x64" sparkle:edSignature="TMnY4y4ju8x9oD32wWcrBXXUhxNE3g6w+8dX1KF4o7op2UIv1mI+g+zJx197LOv79lmEJX1T2JH/C9MAGaKsDw==" />
+Guarda tu trabajo y espera a que finalicen las sincronizaciones. Cierra Revit antes de instalar la actualización. Para una instalación manual, cierra también Jarvey.</description>
+      <pubDate>Fri, 18 Dec 2026 16:17:57 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32/Jarvey-Setup-1.0.32-win-x64.exe?download=1" length="137894980" type="application/octet-stream" sparkle:version="1.0.0.40" sparkle:shortVersionString="1.0.32" sparkle:os="windows-x64" sparkle:edSignature="NGNm5xfeo54hKq3W4aS0e3JtIQO/tQt3JCSnweYy7YhyLjLA0ov8PQqemMswd46oSzT+fklT2TZR++SSqaszAQ==" />
     </item>
   </channel>
 </rss>
