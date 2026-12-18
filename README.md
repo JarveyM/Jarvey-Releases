@@ -4,11 +4,11 @@ Distribución oficial de instaladores y avisos de actualización de Jarvey.
 
 ## Descargar
 
-[Descargar Jarvey 1.0.32 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32/Jarvey-Setup-1.0.32-win-x64.exe?download=1)
+[Descargar Jarvey 1.0.33 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.33/Jarvey-Setup-1.0.33-win-x64.exe?download=1)
 
-[Notas de la versión 1.0.32](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.32) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
+[Notas de la versión 1.0.33](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.33) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
 
-Jarvey 1.0.32 está disponible en los canales estable y de pruebas. Permite generar incidencias desde una selección de interferencias, continuar con Jarvey minimizado y completar pines e imágenes pendientes al volver a sincronizar. El doble clic en una incidencia de interferencia selecciona los dos objetos cuando están disponibles.
+Jarvey 1.0.33 está disponible en los canales estable y de pruebas. Si creaste un proyecto desde Revit y «Sincronizar» estaba deshabilitado, actualiza Jarvey en el equipo de origen, abre la misma copia local y pulsa «Sincronizar». Puedes conservar la exportación original.
 
 ## Actualizar
 
@@ -31,4 +31,4 @@ Jarvey verifica la firma Ed25519 de las actualizaciones antes de ejecutarlas con
 keA1/LvkCxnAlfdGawTwVuUJG079Y2/c7XnWKBdYuuU=
 ```
 
-Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.32 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.
+Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.33 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.

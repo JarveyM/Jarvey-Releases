@@ -4,18 +4,16 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.32</title>
-      <description># Jarvey 1.0.32 para Windows x64
+      <title>Jarvey 1.0.33</title>
+      <description># Jarvey 1.0.33 para Windows x64
 
-- En Interferencias, marca las filas y elige «Sincronizar incidencias…». Revisa la cantidad y pulsa «Sincronizar selección». La generación de pines e imágenes continúa aunque minimices Jarvey. Mantén el proyecto abierto y el equipo encendido, sin suspenderlo.
-- Si se interrumpe la carga, vuelve a sincronizar la misma selección. Jarvey conserva los vínculos existentes y completa las vistas pendientes. También puedes recuperar una reserva propia si el borrador coincide.
-- Las nuevas incidencias de interferencias muestran la prueba en el título y los datos de los elementos en la descripción. Haz doble clic en la incidencia para seleccionar ambos objetos cuando estén disponibles.
-- Se mejoraron los filtros, las columnas de Interferencias, los desplegables de Propiedades y las flechas de Grupo de búsqueda y Plantilla.
-- Se corrigió la eliminación de proyectos y de pruebas compartidas para usuarios autorizados. Al eliminar una prueba se conservan las incidencias vinculadas.
+- Se corrigió el botón «Sincronizar» al abrir un proyecto local creado desde Revit. Si ya tienes una exportación pendiente, abre esa misma copia en el equipo de origen y pulsa «Sincronizar». No hace falta exportarla de nuevo.
+- Los proyectos vacíos y los que reciben modelos IFC o de Revit identifican la primera publicación pendiente. Jarvey comprueba la cuenta y los permisos antes de publicar.
+- Las notificaciones de la nube comienzan cuando el proyecto ya está publicado.
 
 Guarda tu trabajo y espera a que finalicen las sincronizaciones. Cierra Revit antes de instalar la actualización. Para una instalación manual, cierra también Jarvey.</description>
-      <pubDate>Fri, 18 Dec 2026 16:17:57 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.32/Jarvey-Setup-1.0.32-win-x64.exe?download=1" length="137894980" type="application/octet-stream" sparkle:version="1.0.0.40" sparkle:shortVersionString="1.0.32" sparkle:os="windows-x64" sparkle:edSignature="NGNm5xfeo54hKq3W4aS0e3JtIQO/tQt3JCSnweYy7YhyLjLA0ov8PQqemMswd46oSzT+fklT2TZR++SSqaszAQ==" />
+      <pubDate>Fri, 18 Dec 2026 16:56:55 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.33/Jarvey-Setup-1.0.33-win-x64.exe?download=1" length="137888322" type="application/octet-stream" sparkle:version="1.0.0.41" sparkle:shortVersionString="1.0.33" sparkle:os="windows-x64" sparkle:edSignature="JOGBVaqR3DLhJpPej3ISf/ooXzeOFzz4CFrdlVcc4xWZDJfAOtjWWh1YPsLhp6pj/qs6e/8V3yunuFNgM8aiCQ==" />
     </item>
   </channel>
 </rss>
