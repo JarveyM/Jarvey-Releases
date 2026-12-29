@@ -4,17 +4,16 @@
     <title>Jarvey - stable</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.34</title>
-      <description># Jarvey 1.0.34 para Windows x64
+      <title>Jarvey 1.0.35</title>
+      <description># Jarvey 1.0.35 para Windows x64
 
-- Se corrigió un bloqueo al recibir una exportación de Revit si la publicación anterior seguía pendiente. Los editores pueden finalizarla con «Sincronizar» aunque la versión del proyecto no haya cambiado.
-- Si Jarvey ya recibió tu exportación, abre el proyecto en ese mismo equipo y pulsa «Sincronizar» si aparece habilitado. Cuando se cargue el modelo actualizado, revisa los cambios y pulsa «Sincronizar» para publicarlos. Evita repetir la exportación mientras esté en espera.
-- Se añadió la importación de incidencias BCF 2.1 y se ajustaron los pines y la navegación en vistas ortográficas.
-- La detección de interferencias por lotes ajusta el trabajo simultáneo a la memoria disponible y mejora la precisión en modelos grandes.
+- Ahora basta con pulsar una vez el botón de cierre mientras Jarvey inicia o carga un proyecto, incluso si minimizas la ventana.
+- Jarvey cancela las lecturas que puede interrumpir y espera a que terminen las operaciones que guardan archivos. Si quedan cambios sin sincronizar, podrás decidir qué hacer antes de salir.
+- Al volver a iniciar Jarvey puedes abrir el mismo proyecto desde cero o elegir otro.
 
-Guarda tu trabajo, espera a que finalicen las sincronizaciones y cierra Revit antes de instalar. Si descargas el instalador manualmente, cierra también Jarvey.</description>
-      <pubDate>Tue, 29 Dec 2026 01:34:23 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.34/Jarvey-Setup-1.0.34-win-x64.exe?download=1" length="137906930" type="application/octet-stream" sparkle:version="1.0.0.42" sparkle:shortVersionString="1.0.34" sparkle:os="windows-x64" sparkle:edSignature="7GSsLAgT9aY9+QPm+dzsoqThvUCjPk6d1lYgB7Ev2TadyczVdTQL0rMxo9U5RXB6kcE+G2pskHea+7SU7IQGDA==" />
+Guarda tu trabajo, espera a que terminen las sincronizaciones y cierra Revit antes de instalar. Si descargas el instalador manualmente, cierra también Jarvey.</description>
+      <pubDate>Tue, 29 Dec 2026 14:28:42 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.35/Jarvey-Setup-1.0.35-win-x64.exe?download=1" length="137916338" type="application/octet-stream" sparkle:version="1.0.0.43" sparkle:shortVersionString="1.0.35" sparkle:os="windows-x64" sparkle:edSignature="4LqUXsjWUQlg4tgFueMsleA46i0Ylm6NEVCdUs4eJWRUguS4e87HahP6wujPNKCcCcYkp7PmStWedPD7nYqWDQ==" />
     </item>
   </channel>
 </rss>

@@ -4,11 +4,11 @@ Distribución oficial de instaladores y avisos de actualización de Jarvey.
 
 ## Descargar
 
-[Descargar Jarvey 1.0.34 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.34/Jarvey-Setup-1.0.34-win-x64.exe?download=1)
+[Descargar Jarvey 1.0.35 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.35/Jarvey-Setup-1.0.35-win-x64.exe?download=1)
 
-[Notas de la versión 1.0.34](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.34) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
+[Notas de la versión 1.0.35](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.35) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
 
-Jarvey 1.0.34 está disponible en los canales estable y de pruebas. Si hay una exportación en espera, abre el proyecto en el equipo que recibió el modelo y pulsa «Sincronizar» si se habilita. Cuando veas el modelo actualizado, revisa los cambios y vuelve a sincronizar para publicarlo.
+Jarvey 1.0.35 está disponible en los canales estable y de pruebas. Si cierras el visor durante la carga, Jarvey recuerda tu solicitud y espera a que terminen las operaciones que guardan archivos. Al volver a abrirlo puedes elegir el mismo proyecto u otro.
 
 ## Actualizar
 
@@ -31,4 +31,4 @@ Jarvey verifica la firma Ed25519 de las actualizaciones antes de ejecutarlas con
 keA1/LvkCxnAlfdGawTwVuUJG079Y2/c7XnWKBdYuuU=
 ```
 
-Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.34 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.
+Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.35 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.
