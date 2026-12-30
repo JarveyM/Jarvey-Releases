@@ -4,11 +4,11 @@ Distribución oficial de instaladores y avisos de actualización de Jarvey.
 
 ## Descargar
 
-[Descargar Jarvey 1.0.36 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.36/Jarvey-Setup-1.0.36-win-x64.exe?download=1)
+[Descargar Jarvey 1.0.37 para Windows](https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.37/Jarvey-Setup-1.0.37-win-x64.exe?download=1)
 
-[Notas de la versión 1.0.36](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.36) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
+[Notas de la versión 1.0.37](https://github.com/JarveyM/Jarvey-Releases/releases/tag/v1.0.37) · [Todas las versiones](https://github.com/JarveyM/Jarvey-Releases/releases)
 
-Jarvey 1.0.36 está disponible en los canales estable y de pruebas. El visor responde más rápido al cerrar durante la carga de proyectos grandes. Las operaciones que guardan archivos terminan antes del cierre y se mantiene el aviso de cambios sin sincronizar.
+Jarvey 1.0.37 está disponible en los canales estable y de pruebas. Mejora la fluidez de los planos 2D y la nitidez al superponerlos sobre el modelo 3D. También puedes recorrer el modelo en realidad virtual y consultar propiedades con un visor de PC compatible con OpenXR.
 
 ## Actualizar
 
@@ -31,4 +31,4 @@ Jarvey verifica la firma Ed25519 de las actualizaciones antes de ejecutarlas con
 keA1/LvkCxnAlfdGawTwVuUJG079Y2/c7XnWKBdYuuU=
 ```
 
-Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.36 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.
+Cada versión incluye su SHA-256 y su firma Ed25519. El instalador 1.0.37 carece de certificado Windows Authenticode, por lo que Windows puede mostrar «Editor desconocido» y pedir permisos de administrador. No compartas contraseñas ni claves para instalar Jarvey.
