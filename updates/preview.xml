@@ -4,17 +4,17 @@
     <title>Jarvey - preview</title>
     <language>es</language>
     <item>
-      <title>Jarvey 1.0.37</title>
-      <description># Jarvey 1.0.37 para Windows x64
+      <title>Jarvey 1.0.38</title>
+      <description># Jarvey 1.0.38 para Windows x64
 
-- El zoom y el desplazamiento por los planos 2D son más fluidos. El visor conserva la imagen mientras prepara el siguiente nivel de detalle.
-- Al superponer un plano con PDF compatible sobre el modelo 3D, toda la zona visible cambia de resolución a la vez. El texto se mantiene nítido hasta los bordes del plano.
-- La biblioteca de planos y el selector de láminas tienen controles más claros. Puedes mover las anotaciones locales y ajustar el ancho del texto.
-- En 3D puedes iniciar Realidad virtual con un visor de PC compatible con OpenXR. Usa los mandos para recorrer el modelo, saltar a otro punto, seleccionar elementos y consultar sus propiedades en la mano izquierda.
+- En proyectos compartidos, las anotaciones y zonas de altura de los planos se descargan en segundo plano al abrir el proyecto. Las nuevas ediciones se sincronizan automáticamente si tienes permiso de escritura.
+- Para compartir marcas y zonas guardadas con versiones anteriores, usa «Compartir anteriores de este plano» o «Compartir anteriores de todo el proyecto» en la barra 2D. Jarvey pide confirmación y conserva los originales locales.
+- Al exportar un plano puedes elegir el PDF original o incluir anotaciones, pines de incidencias y marcadores de fotos 360°. Las zonas de altura permiten ajustar qué elementos aparecen en cada región. Se mantienen los permisos de las incidencias.
+- Mejoran el desplazamiento y la nitidez de los planos en 2D y al superponerlos en el modelo 3D.
 
 Guarda tu trabajo, espera a que terminen las sincronizaciones y cierra Revit antes de instalar. Si descargas el instalador manualmente, cierra también Jarvey.</description>
-      <pubDate>Wed, 30 Dec 2026 17:41:51 GMT</pubDate>
-      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.37/Jarvey-Setup-1.0.37-win-x64.exe?download=1" length="141634673" type="application/octet-stream" sparkle:version="1.0.0.45" sparkle:shortVersionString="1.0.37" sparkle:os="windows-x64" sparkle:edSignature="0MWL1EtEFL36Ug5Q0q9MYOpsrjiomWdKQISt5lPIs6W4exgzmBHMtq8IoTN9jh1Bth30oTWwsKBWJSbym7RNAA==" />
+      <pubDate>Sat, 02 Jan 2027 00:09:36 GMT</pubDate>
+      <enclosure url="https://github.com/JarveyM/Jarvey-Releases/releases/download/v1.0.38/Jarvey-Setup-1.0.38-win-x64.exe?download=1" length="144378396" type="application/octet-stream" sparkle:version="1.0.0.46" sparkle:shortVersionString="1.0.38" sparkle:os="windows-x64" sparkle:edSignature="q3u49NL5duRpLy9WZphTb8JEX3VK/Ju6K6axdK50hdAcE+kDGWpqn1iO5qBXV4U3t66wB5dQSjpqVyagMgVOCA==" />
     </item>
   </channel>
 </rss>
